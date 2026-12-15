@@ -35,9 +35,6 @@ A cada dia me aprofundo mais no universo do desenvolvimento, buscando evoluir e 
 ### 🗄️ Banco de Dados
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
-### 🤖 Ferramentas de IA
-<img src="https://skillicons.dev/icons?i=claude&theme=dark" />
-
 ---
 
 ## 💼 Experiência
