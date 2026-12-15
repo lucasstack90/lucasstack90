@@ -19,6 +19,7 @@ A cada dia me aprofundo mais no universo do desenvolvimento, buscando evoluir e 
 - ⚡ Desenvolvimento web com **JavaScript**
 - 🎨 Interfaces com **HTML**, **CSS** e **Bootstrap**
 - 🗄️ Banco de dados com **MySQL**
+- 🤖 Desenvolvimento assistido por IA com **Claude Code**
 - 📚 Aprendizado contínuo e construção de projetos
 
 ---
@@ -33,6 +34,17 @@ A cada dia me aprofundo mais no universo do desenvolvimento, buscando evoluir e 
 
 ### 🗄️ Banco de Dados
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+
+### 🤖 Ferramentas de IA
+<img src="https://skillicons.dev/icons?i=claude&theme=dark" />
+
+---
+
+## 💼 Experiência
+
+### 🤖 Claude Code
+
+Experiência prática no uso do **Claude Code** para desenvolver, organizar e evoluir projetos, aproveitando a IA para ganhar produtividade sem abrir mão da qualidade do código.
 
 ---
 
