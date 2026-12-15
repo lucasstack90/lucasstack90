@@ -1,59 +1,58 @@
-
-<img align="center" alt="" src="img/Black and White Simple Project Manager LinkedIn Banner (1).gif">
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<br>
-
-👋 Olá! Atualmente curso o **3º ano do Ensino Médio Técnico em Desenvolvimento de Sistemas** no Colégio Ana Vanda Bassara. 
-
-❤️ Sou apaixonado por tecnologia e acredito no meu potencial para realizar grandes projetos. A cada dia, venho me aprofundando e me encantando ainda mais pelo universo do Desenvolvimento, buscando sempre transformar café em código de qualidade!
+<h1 align="center">Lucas Aguiar Correa 👋</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lucasaguiarcorrea/" target="_blank">
-    <img src="https://img.icons8.com/doodle/40/0000/linkedin--v2.png"/>
-  </a>
-  <a href="https://github.com/lucasstack90" target="_blank">
-    <img src="https://img.icons8.com/doodle/40/0000/github--v1.png"/>
-  </a>
+  Técnico em Desenvolvimento de Sistemas pelo
+  <a href="https://github.com/lucasstack90">Colégio Ana Vanda Bassara</a>
 </p>
 
+---
 
- <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+## 👨‍💻 Sobre Mim
 
-<h3 align="left">My Stack ~</h3>
+Formado no **Ensino Médio Técnico em Desenvolvimento de Sistemas**, apaixonado por tecnologia e por transformar café em código de qualidade ☕.
 
-  <img align="left" alt="HTML5" title="HTML5" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img align="left" alt="CSS3" title="CSS3" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
- <img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-  <img align="left" alt="CSS3" title="CSS3" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="25" width="30px" 
-    style="padding-right: 10px;" alt="mysql logo"  />
+A cada dia me aprofundo mais no universo do desenvolvimento, buscando evoluir e acreditando no meu potencial para realizar grandes projetos.
 
+### 🚀 Principais Tecnologias & Interesses
 
+- 🐍 Programação com **Python**
+- ⚡ Desenvolvimento web com **JavaScript**
+- 🎨 Interfaces com **HTML**, **CSS** e **Bootstrap**
+- 🗄️ Banco de dados com **MySQL**
+- 📚 Aprendizado contínuo e construção de projetos
+
+---
+
+## 🛠️ Tecnologias & Ferramentas
+
+### ⚙️ Linguagens
+<img src="https://skillicons.dev/icons?i=python,javascript&theme=dark" />
+
+### 🎨 Frontend
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark" />
+
+### 🗄️ Banco de Dados
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+
+---
+
+## 🎓 Formação
+
+### 🏫 Ensino Médio Técnico em Desenvolvimento de Sistemas
+
+**Colégio Ana Vanda Bassara** — concluído.
+
+---
+
+## 📫 Entre em Contato
+
+- 💼 LinkedIn: [linkedin.com/in/lucasaguiarcorrea](https://www.linkedin.com/in/lucasaguiarcorrea/)
+- 🐙 GitHub: [@lucasstack90](https://github.com/lucasstack90)
 
 <div align="center">
-  <picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucasstack90/lucasstack90/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucasstack90/lucasstack90/output/github-contribution-grid-snake.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/lucasstack90/lucasstack90/output/github-contribution-grid-snake.svg">
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucasstack90/lucasstack90/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucasstack90/lucasstack90/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/lucasstack90/lucasstack90/output/github-contribution-grid-snake.svg">
+  </picture>
 </div>
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
